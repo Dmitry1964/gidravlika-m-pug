@@ -1,4 +1,4 @@
-import './style.scss'
+import '../sass/style.scss'
 
 const counter = document.querySelector('.counter')
 let count = 0
