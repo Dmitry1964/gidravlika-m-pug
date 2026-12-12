@@ -1,1 +1,12 @@
-@use 'global';
+
+// Global styles
+// @use 'global';
+@use 'variables';
+@use 'mixins';
+@use './global/fonts';
+@use './global/reboot';
+@use './global/container';
+@use './global/utils';
+
+
+// Blocks
