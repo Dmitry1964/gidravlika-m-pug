@@ -1,9 +1,15 @@
 import { defineConfig } from 'vite'
 import pugPlugin from 'vite-plugin-pug'
 
+const pug = pugPlugin({ pretty: true }, { title: 'Гидравлика М' })
+pug.transformIndexHtml = {
+  order: 'pre',
+  handler: pug.transformIndexHtml,
+}
+
 export default defineConfig({
   plugins: [
-    pugPlugin({ pretty: true }),
+    pug,
     {
       name: 'pug-full-reload',
       handleHotUpdate({ file, server }) {

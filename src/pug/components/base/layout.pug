@@ -22,7 +22,6 @@ html(lang="ru")
     //- link(rel="preload", href="fonts/placeholder.woff2", as="font", crossorigin="anonymous")
     link(rel="stylesheet", href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css", crossorigin="anonymous")
     link(rel="stylesheet", href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css", crossorigin="")
-    link(rel="stylesheet", href="css/style.min.css")
 
   body
     .wrapper(class=wrapperMods)
@@ -38,4 +37,4 @@ html(lang="ru")
     <!-- Make sure you put this AFTER Leaflet's CSS -->
     script(src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js", crossorigin="")
     script(src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js")
-    script(src="js/main.min.js")
+    script(type="module", src="/src/js/index.js")
