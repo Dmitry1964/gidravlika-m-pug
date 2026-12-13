@@ -1,5 +1,16 @@
 mixin header(headerMods, currentUrl)
   header.header(class=headerMods)
-    .container 
-      .header_wrapper 
+    .container
+      .header_wrapper
+        .header_img
+          +img("header", "header-back", "jpg", "webp", 1440, 103, "Header banner")
+        .header_info
+          a.header_logo(href="/")
+            +imgSvg("svg", "logo-header", "svg", 50, 50, "Company logo")
+            p.header_logo_slogan Продажа и сервис<br>спецтехники
+          .header_logo_title
+            +imgSvg("svg", "logo-title", "svg", 175, 45, "Company logo")
+          .header_contact
+            +imgSvg("svg", "icon-phone-header", "svg", 50, 50, "Phone icon")
+            a.header_contact_phone(href="tel:+78442263103 ") +7 (8442) 263-103
 
