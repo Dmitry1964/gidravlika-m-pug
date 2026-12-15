@@ -1,63 +1,15 @@
 @use "../variables.scss" as *;
 
 .header {
-  background-color: $color-nero;
-}
-
-.header_wrapper {
-  display: grid;
-  grid-template-columns: 1fr;
-  grid-template-rows: auto auto;
-}
-
-.header_img {
-  grid-row-start: 1;
-  grid-row-end: 2;
-  grid-column-start: 1;
-  grid-column-end: 2;
+  background-color: transparent;
+  width: 100%;
 }
 
 .header_info {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
-  grid-row-start: 1;
-  grid-row-end: 2;
-  grid-column-start: 1;
-  grid-column-end: 2;
   align-items: center;
+
 }
 
-.header_logo {
-  display: flex;
-}
 
-.header_logo_slogan {
-  font-size: 1.6rem;
-  line-height: auto;
-  text-transform: uppercase;
-  text-align: center;
-  margin-left: 1.5rem;
-
-  color: $color-neon-blue;
-}
-
-.header_logo_title {
-  display: flex;
-  justify-content: center;
-}
-
-.header_contact {
-  display: flex;
-  align-items: center;
-  justify-content: flex-end;
-}
-
-.header_contact_phone {
-  font-size: 2.6rem;
-  line-height: auto;
-  text-transform: uppercase;
-  text-align: center;
-  margin-left: 1.5rem;
-
-  color: $color-neon-blue;
-}

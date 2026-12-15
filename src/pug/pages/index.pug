@@ -1,14 +1,15 @@
 extends ../components/base/layout.pug
 
+block variables
+  - const title = "Продажа спецтехники" //- на страницах кроме главной используйте О нас — ProjectName
+  - const wrapperMods = ""
+  - const hasHeader = true
+  - const headerMods = "position-absolute"
+  - const hasFooter = true
+  - const footerMods = ""
+  - const currentUrl = "index.html" //- для остальных страниц пишем пустую строку или индекс активного headerLinks
+
 
 block main
   main.page
-    h1 Vite + Pug
-    p Редактор готов к разработке сайта.
-    button.counter(type='button') Счётчик: 0
-    p
-      | Для начала разработки сайта, откройте файл 
-      code src/pug/pages/index.pug
-      |  и измените его содержимое. kdkdkdkd 
-    h2 Ссылка на документацию
-    
+    +banner()
