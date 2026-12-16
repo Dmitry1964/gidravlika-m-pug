@@ -1,0 +1,29 @@
+.banner_wrapper {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: auto auto;
+}
+
+.banner_img,
+ .banner_content {
+  grid-column-start: 1;
+  grid-column-end: 2;
+  grid-row-start: 1;
+  grid-row-end: 2;
+}
+
+.banner_content {
+  display: flex;
+  flex-direction: column;
+  // justify-content: center;
+  align-items: center;
+}
+
+.banner_contacts {
+  justify-items: flex-end;
+  color: red;
+}
+
+.banner_title {
+
+}
