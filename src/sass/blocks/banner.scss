@@ -1,3 +1,5 @@
+@use '../variables.scss' as *;
+
 .banner_wrapper {
   display: grid;
   grid-template-columns: 1fr;
@@ -15,15 +17,31 @@
 .banner_content {
   display: flex;
   flex-direction: column;
-  // justify-content: center;
+  justify-content: end;
   align-items: center;
-}
-
-.banner_contacts {
-  justify-items: flex-end;
-  color: red;
+  padding-bottom: 3rem;
 }
 
 .banner_title {
+  margin-bottom: 6rem;;
+}
 
+
+.banner_contacts {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: $color-dodger-blue;
+  font-size: 3rem;
+  gap: 6rem;
+}
+
+.banner_contacts_email {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+
+  & a {
+  color: $color-dodger-blue;
+  }
 }

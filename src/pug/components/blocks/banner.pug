@@ -5,8 +5,8 @@ mixin banner()
         +img('banner', 'banner-background', "jpg", 'wepb', 1920, 760, "Фон баннера")
       .banner_content
         h2.banner_title ПРОДАЖА И СЕРВИС СТРОИТЕЛЬНОЙ ТЕХНИКИ Г. ВОЛГОГРАД
-        ul.banner_contacts
-          li.banner_contacts_item
-            span г. Волгоград ул. Лавренева, 19Д
-          li.banner_contacts_item
+        .banner_contacts
+          span г. Волгоград ул. Лавренева, 19Д
+          .banner_contacts_email
+            +imgSvg("svg", "icon-mail-banner", "svg", 50, 50, "Phone icon")
             a(href="mailto:gidravlika-m@mail.ru") gidravlika-m@mail.ru
