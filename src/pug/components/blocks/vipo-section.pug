@@ -25,8 +25,10 @@ mixin vipo-section()
       }
     ];
   section.vipo-section
+    .vipo-section-title
+      h2 Автовышки и краны-манипуляторы
     .container
       .vipo-section-cards
         each item in cardItems
-          a(href=item.href)
+          a.vipo-section-link(href=item.href)
             +card-item(item.title, item.path, item.image, item.format, item.formatWeb, item.width, item.height, item.altText)
