@@ -8,8 +8,10 @@ block variables
   - const hasFooter = true
   - const footerMods = ""
   - const currentUrl = "index.html" //- для остальных страниц пишем пустую строку или индекс активного headerLinks
+  -const breadcrumbs = [{ name: "Главная", href: "index.html" }]
 
 
 block main
   main.page
     +banner()
+    +breadcrumbs(breadcrumbs, false)

@@ -13,3 +13,7 @@
 
 @use './blocks/header';
 @use './blocks/banner.scss';
+
+
+// mixins
+@use './mixins/breadcrumbs';
