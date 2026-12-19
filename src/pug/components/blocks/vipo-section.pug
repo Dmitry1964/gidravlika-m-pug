@@ -1,0 +1,32 @@
+mixin vipo-section()
+  -
+    const cardItems = [
+      {
+        title: 'Автовышки',
+        path: 'cards',
+        image: 'agp-card-img',
+        format: 'jpg',
+        formatWeb: 'webp',
+        width: 400,
+        height: 300,
+        altText: 'Автовышки',
+        href: '#'
+      },
+      {
+        title: 'Краны-манипуляторы',
+        path: 'cards',
+        image: 'kmu-card-img',
+        format: 'jpg',
+        formatWeb: 'webp',
+        width: 400,
+        height: 300,
+        altText: 'Краны-манипуляторы',
+        href: '#'
+      }
+    ];
+  section.vipo-section
+    .container
+      .vipo-section-cards
+        each item in cardItems
+          a(href=item.href)
+            +card-item(item.title, item.path, item.image, item.format, item.formatWeb, item.width, item.height, item.altText)

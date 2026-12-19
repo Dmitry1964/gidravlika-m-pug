@@ -13,7 +13,9 @@
 
 @use './blocks/header';
 @use './blocks/banner.scss';
+@use './blocks/vipo-section';
 
 
 // mixins
 @use './mixins/breadcrumbs';
+@use './mixins/card-item';

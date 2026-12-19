@@ -1,0 +1,6 @@
+
+mixin card-item(title, path, image, format, formatWeb, width, height, altText)
+  .card-item
+    .card-item-img
+      +img(path, image, format, formatWeb, width, height, altText)
+    h3.card-item-title=title
