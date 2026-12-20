@@ -31,4 +31,4 @@ mixin vipo-section()
       .vipo-section-cards
         each item in cardItems
           a.vipo-section-link(href=item.href)
-            +card-item(item.title, item.path, item.image, item.format, item.formatWeb, item.width, item.height, item.altText)
+            +card-vipo(item.title, item.path, item.image, item.format, item.formatWeb, item.width, item.height, item.altText)

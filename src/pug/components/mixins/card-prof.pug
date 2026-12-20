@@ -1,0 +1,6 @@
+
+mixin card-prof(title, path, image, format, formatWeb, width, height, altText)
+  .card-prof
+    .card-prof-img
+      +img(path, image, format, formatWeb, width, height, altText)
+    h3.card-prof-title=title

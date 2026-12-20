@@ -1,0 +1,32 @@
+@use '../variables' as *;
+
+.card-prof {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 1fr auto;
+  max-width: 250px;
+  box-shadow: 4px 4px 10px $color-carmine-20,
+              -4px -4px 10px $color-carmine-20;
+  // padding: 0 25px 15px;
+  // border-radius: 30px;
+}
+
+.card-prof-img,
+.card-prof-title {
+  grid-column-start: 1;
+  grid-column-end: 2;
+  grid-row-start: 1;
+  grid-row-end: 2;
+}
+
+.card-prof-title {
+  font-size: 1.8rem;
+  line-height: 2.6rem;
+  font-weight: 400;
+  // text-transform: uppercase;
+  color: $color-default-black;
+  justify-self: center;
+  align-self: flex-end;
+  padding: 0;
+  margin: 0 0 25px;
+}

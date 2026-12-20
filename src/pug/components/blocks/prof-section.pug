@@ -1,0 +1,80 @@
+mixin prof-section()
+  -
+    const cardItems = [
+      {
+        title: 'Минипогрузчики',
+        path: 'cards',
+        image: 'mini-loader-img',
+        format: 'jpg',
+        formatWeb: 'webp',
+        width: 300,
+        height: 300,
+        altText: 'Минипогрузчики',
+        href: '#'
+      },
+      {
+        title: 'Экскаваторы-погрузчики',
+        path: 'cards',
+        image: 'backhoe-loader-img',
+        format: 'jpg',
+        formatWeb: 'webp',
+        width: 300,
+        height: 300,
+        altText: 'Экскаваторы-погрузчики',
+        href: '#'
+      },
+            {
+        title: 'Фронтальные погрузчики',
+        path: 'cards',
+        image: 'loader-img',
+        format: 'jpg',
+        formatWeb: 'webp',
+        width: 300,
+        height: 300,
+        altText: 'Фронтальные погрузчики',
+        href: '#'
+      },
+      {
+        title: 'Колесные экскаваторы',
+        path: 'cards',
+        image: 'backhoe-wheeled-img',
+        format: 'jpg',
+        formatWeb: 'webp',
+        width: 300,
+        height: 300,
+        altText: 'Колесные экскаваторы',
+        href: '#'
+      },
+            {
+        title: 'Гусенечные экскаваторы',
+        path: 'cards',
+        image: 'backhoe-crawler-img',
+        format: 'jpg',
+        formatWeb: 'webp',
+        width: 300,
+        height: 300,
+        altText: 'Гусенечные экскаваторы',
+        href: '#'
+      },
+      {
+        title: 'Миниэкскаваторы',
+        path: 'cards',
+        image: 'mini-loader-img',
+        format: 'jpg',
+        formatWeb: 'webp',
+        width: 300,
+        height: 300,
+        altText: 'Миниэкскаваторы',
+        href: '#'
+      }
+
+    ];
+
+  section.prof-section
+    .prof-section-title
+      h2 Дорожно-строительная техника
+    .container
+      .prof-section-list
+        each item in cardItems
+          a.prof-section-link(href=item.href)
+            +card-prof(item.title, item.path, item.image, item.format, item.formatWeb, item.width, item.height, item.altText)

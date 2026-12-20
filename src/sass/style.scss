@@ -15,8 +15,12 @@
 @use './blocks/banner.scss';
 @use './blocks/vipo-section';
 @use './blocks/about.scss';
+@use './blocks/prof-section.scss';
+
 
 
 // mixins
 @use './mixins/breadcrumbs';
-@use './mixins/card-item';
+@use './mixins/card-vipo';
+@use './mixins/card-prof';
+
