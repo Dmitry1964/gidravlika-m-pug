@@ -6,6 +6,11 @@
   grid-template-rows: auto auto;
 }
 
+.banner_img {
+  display: flex;
+  justify-content: center;
+}
+
 .banner_img,
  .banner_content {
   grid-column-start: 1;
