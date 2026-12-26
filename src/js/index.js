@@ -1,4 +1,5 @@
 import '../sass/style.scss'
+import './banner.js'
 
 const counter = document.querySelector('.counter')
 let count = 0
