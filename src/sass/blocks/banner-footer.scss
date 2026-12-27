@@ -35,6 +35,10 @@
   @include vp-767 {
     font-size: 14px;
   }
+
+  @include vp-429 {
+    display: none;
+  }
 }
 
 .banner-footer-sale {
@@ -48,23 +52,25 @@
     font-size: 16px;
   }
 
-    @include vp-767 {
+  @include vp-767 {
     font-size: 14px;
   }
 
+  @include vp-429 {
+    display: none;
+  }
 
   & a {
-    font-size: 16px;
+    font-size: clamp(2rem, 2vw, 2.4rem);
     color: $color-default-white;
 
     @include vp-1023 {
       font-size: 16px;
     }
 
-      @include vp-767 {
-    font-size: 14px;
-  }
-
+    @include vp-767 {
+      font-size: 14px;
+    }
   }
 }
 
@@ -72,7 +78,7 @@
   display: flex;
   align-items: center;
   gap: 15px;
-  font-size: 16px;
+  font-size: clamp(2rem, 2vw, 2.4rem);
   color: $color-default-white;
 
   @include vp-1023 {
@@ -80,7 +86,7 @@
   }
 
   & a {
-    font-size: 16px;
+    font-size: clamp(2rem, 2vw, 2.4rem);
     color: $color-default-white;
 
     @include vp-1023 {
@@ -91,4 +97,59 @@
   @include vp-767 {
     display: none;
   }
+}
+
+.banner-footer-button {
+  display: none;
+  border: none;
+  padding: 0 0 4px;
+  margin: 0;
+  width: 120px;
+  border-radius: 10px;
+  background: linear-gradient(180deg, #f2f2f2 0%, #dedede 50%, #bdbdbd 100%);
+  box-shadow: 0px -2px 3px #00000022, 0px 2px 2px #ffffff85;
+
+
+  & span {
+    font-size: 12px;
+    line-height: 14px;
+    color: $color-mardi-gras;
+    text-transform: lowercase;
+  }
+
+  @include vp-429 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+  }
+}
+
+.banner-footer-arrow {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  align-items: center;
+}
+
+[id="arrow_1"], [id="arrow_2"], [id="arrow_3"], [id="arrow_4"]{
+  height: 1px;
+  background-color: $color-mardi-gras;
+  border-radius: 1px;
+}
+
+[id="arrow_1"] {
+  width: 20px;
+}
+
+[id="arrow_2"] {
+  width: 14px;
+}
+
+[id="arrow_3"] {
+  width: 8px;
+}
+
+[id="arrow_4"] {
+  width: 4px;
 }
