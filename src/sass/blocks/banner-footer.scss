@@ -4,6 +4,7 @@
 .banner-footer {
   background-color: $color-mardi-gras;
   padding: 25px 0;
+  position: relative;
 
   @include vp-1023 {
     padding: 10px 0;
@@ -107,12 +108,11 @@
   width: 120px;
   border-radius: 10px;
   background: linear-gradient(180deg, #f2f2f2 0%, #dedede 50%, #bdbdbd 100%);
-  box-shadow: 0px -2px 3px #00000022, 0px 2px 2px #ffffff85;
-
 
   & span {
     font-size: 12px;
     line-height: 14px;
+    font-weight: 700;
     color: $color-mardi-gras;
     text-transform: lowercase;
   }
@@ -132,7 +132,10 @@
   align-items: center;
 }
 
-[id="arrow_1"], [id="arrow_2"], [id="arrow_3"], [id="arrow_4"]{
+[id="arrow_1"],
+[id="arrow_2"],
+[id="arrow_3"],
+[id="arrow_4"] {
   height: 1px;
   background-color: $color-mardi-gras;
   border-radius: 1px;
@@ -152,4 +155,71 @@
 
 [id="arrow_4"] {
   width: 4px;
+}
+
+.banner-footer-dialog {
+  position: relative;
+  border: none;
+  border-radius: 15px;
+  width: 100%;
+  background: linear-gradient(180deg, #f2f2f2 0%, #dedede 50%, #bdbdbd 100%);
+
+opacity: 0;
+  transform: translateY(12px);
+  transition:
+    opacity 250ms ease,
+    transform 250ms ease,
+    overlay 250ms ease allow-discrete,
+    display 250ms ease allow-discrete;
+
+  &[open] {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  @starting-style {
+    &[open] {
+      opacity: 0;
+      transform: translateY(12px);
+    }
+  }
+
+  &::backdrop {
+    background: rgb(0 0 0 / 0%);
+    transition: background 250ms ease;
+  }
+
+  &[open]::backdrop {
+    background: rgb(0 0 0 / 60%);
+  }
+
+  @starting-style {
+    &[open]::backdrop {
+      background: rgb(0 0 0 / 0%);
+    }
+  }
+
+}
+
+.banner-footer-dialog-contacts {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  align-items: flex-start;
+  width: 90%;
+  padding: 10px 0;
+
+  font-size: 1.6rem;
+  line-height: 1.2;
+  color: $color-mardi-gras;
+
+  & a {
+    color: $color-mardi-gras;
+  }
+}
+
+.banner-footer-dialog-close {
+  position: absolute;
+  top: 15px;
+  right: 15px;
 }

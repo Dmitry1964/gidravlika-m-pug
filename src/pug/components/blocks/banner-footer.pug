@@ -9,10 +9,19 @@ mixin banner-footer()
         .banner-footer-service
           span Служба сервиса
           a(href="tel:+79610793209") +7 961-079-32-09
-        button.banner-footer-button
+        button.banner-footer-button(type="button" aria-label="Открать контакты")
           span Контакты
           .banner-footer-arrow
             div(id="arrow_1")
             div(id="arrow_2")
             div(id="arrow_3")
             div(id="arrow_4")
+        dialog.banner-footer-dialog
+          .banner-footer-dialog-contacts
+            span г. Волгоград, ул. им. Лавренева, 19Д
+            a(href="tel:+78442263101") Бухгалтерия: +7 (8442) 263-101
+            a(href="tel:+78442263103") Отдел продаж: +7 (8442) 263-103
+            a(href="tel:+79610793209") Служба сервиса: +7 961-079-32-09
+            a(href="tel:+79608726622") Ремонт оборудования: +7 960-872-66-22
+
+          button.banner-footer-dialog-close(type="button" aria-label="Закрыть") ×
