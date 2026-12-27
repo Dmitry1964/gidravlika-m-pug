@@ -1,10 +1,5 @@
 @use '../variables.scss' as *;
 
-.banner_wrapper {
-  display: grid;
-  grid-template-columns: 1fr;
-  grid-template-rows: auto auto;
-}
 
 .banner_swiper {
   width: 100%;
@@ -16,23 +11,10 @@
   justify-content: center;
 }
 
-.banner_img picture,
-.banner_img img {
-  display: block;
-  // width: 100%;
-}
 
 .banner_img img {
   // height: clamp(28rem, 55vw, 55rem);
   object-fit: cover;
-}
-
-.banner_img,
-.banner_content {
-  grid-column-start: 1;
-  grid-column-end: 2;
-  grid-row-start: 1;
-  grid-row-end: 2;
 }
 
 .banner_swiper .swiper-pagination {
@@ -51,34 +33,3 @@
   opacity: 1;
 }
 
-.banner_content {
-  display: flex;
-  flex-direction: column;
-  justify-content: end;
-  align-items: center;
-  padding-bottom: 3rem;
-}
-
-.banner_title {
-  margin-bottom: 6rem;;
-}
-
-
-.banner_contacts {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  color: $color-dodger-blue;
-  font-size: 3rem;
-  gap: 6rem;
-}
-
-.banner_contacts_email {
-  display: flex;
-  align-items: center;
-  gap: 2.5rem;
-
-  & a {
-  color: $color-dodger-blue;
-  }
-}
