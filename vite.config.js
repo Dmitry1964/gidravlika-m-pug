@@ -1,5 +1,15 @@
 import { defineConfig } from 'vite'
 import pugPlugin from 'vite-plugin-pug'
+import { readdirSync } from 'node:fs'
+import { resolve } from 'node:path'
+import { fileURLToPath } from 'node:url'
+
+const rootDir = fileURLToPath(new URL('.', import.meta.url))
+const htmlPages = Object.fromEntries(
+  readdirSync(rootDir)
+    .filter((file) => file.endsWith('.html'))
+    .map((file) => [file.replace(/\.html$/, ''), resolve(rootDir, file)]),
+)
 
 const pug = pugPlugin({ pretty: true }, { title: 'Гидравлика М', hasHeader: true })
 pug.transformIndexHtml = {
@@ -23,6 +33,11 @@ export default defineConfig({
     watch: {
       usePolling: true,
       interval: 100,
+    },
+  },
+  build: {
+    rolldownOptions: {
+      input: htmlPages,
     },
   },
 })
