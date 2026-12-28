@@ -1,0 +1,32 @@
+@use '../variables' as *;
+
+.card-chetra {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 1fr auto;
+  max-width: 450px;
+  box-shadow: 4px 4px 10px $color-mardi-gras-30,
+              -4px -4px 10px $color-mardi-gras-30;
+  padding: 0 25px 15px;
+  border-radius: 15px;
+}
+
+.card-chetra-img,
+.card-chetra-title {
+  grid-column-start: 1;
+  grid-column-end: 2;
+  grid-row-start: 1;
+  grid-row-end: 2;
+}
+
+.card-chetra-title {
+  font-size: clamp(2rem, 2.5vw, 3.2rem);
+  line-height: 4rem;
+  font-weight: 400;
+  text-transform: uppercase;
+  color: $color-mardi-gras;
+  justify-self: center;
+  align-self: flex-end;
+  padding: 0;
+  margin: 0;
+}

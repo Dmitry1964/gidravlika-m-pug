@@ -17,6 +17,7 @@
 @use './blocks/about.scss';
 @use './blocks/prof-section.scss';
 @use './blocks/banner-footer.scss';
+@use './blocks/chetra-section.scss';
 
 
 
@@ -24,4 +25,4 @@
 @use './mixins/breadcrumbs';
 @use './mixins/card-vipo';
 @use './mixins/card-prof';
-
+@use './mixins/card-chetra.scss';
