@@ -13,6 +13,7 @@
     "vite": "^8.4.0"
   },
   "dependencies": {
+    "leaflet": "^1.9.4",
     "pug": "^3.0.4",
     "swiper": "^14.5.0",
     "vite-plugin-pug": "^0.4.1"
