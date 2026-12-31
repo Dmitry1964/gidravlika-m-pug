@@ -1,4 +1,8 @@
-mixin footer()
+mixin footer(footerMods)
   footer.footer
     .container
-      p.footer_text &copy; 2023 Продажа спецтехники. Все права защищены.
+      .footer-wrapper
+        .footer-left(itemscope, itemtype="http://schema.org/Organization")
+          +footer-contacts()
+        .footer-right
+          +map()

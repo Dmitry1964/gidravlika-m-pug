@@ -1,0 +1,53 @@
+@use "../variables.scss" as *;
+@use "../mixins.scss" as *;
+
+.footer-contacts {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.footer-contacts-title {
+  font-size: clamp(2.4rem, 2.5vw, 3.6rem);
+  color: $color-default-white;
+  margin: 20px 0;
+  padding: 0;
+  font-weight: 400;
+  text-transform: uppercase;
+
+  @include vp-1023 {
+    margin: 10px 0;
+  }
+}
+
+.footer-contacts-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 0;
+  margin: 0;
+  row-gap: 15px;
+
+  @include vp-1023 {
+    grid-row: 5px;
+  }
+
+  & dt {
+    font-size: clamp(1.6rem, 1.7vw, 2rem);
+    color: $color-default-white;
+    font-weight: 400;
+  }
+
+  & a {
+    font-size: clamp(1.6rem, 1.7vw, 2rem);
+    color: $color-default-white;
+    font-weight: 400;
+  }
+
+  & dd {
+    display: flex;
+    padding: 0;
+    margin: 0;
+    justify-content: flex-end;
+  }
+}
