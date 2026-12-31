@@ -1,0 +1,22 @@
+extends ../components/base/layout.pug
+
+block variables
+  - const title = "Купить КМУ VIPO" //- на страницах кроме главной используйте О нас — ProjectName
+  - const wrapperMods = ""
+  - const hasHeader = true
+  - const headerMods = ""
+  - const hasFooter = true
+  - const footerMods = ""
+  - const currentUrl = "kmu-catalog.html" //- для остальных страниц пишем пустую строку или индекс активного headerLinks
+  -const breadcrumbs = [{ name: "Главная", href: "index.html" },{ name: "Каталог КМУ", href: "#" }]
+  -const isButton = false
+
+block main
+  main
+    //- +banner()
+    //- +banner-footer()
+    +breadcrumbs(breadcrumbs, isButton)
+    //- +about()
+    //- +vipo-section()
+    //- +prof-section()
+
