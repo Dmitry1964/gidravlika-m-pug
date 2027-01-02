@@ -126,13 +126,18 @@ mixin agp-list()
         altText: "Изображение автовышки"
       },
     ]
+    const menuMods = "isPageVipo"
+    const asideMenuItems = [
+      { name: "Автогидроподъёмники", href: "#" },
+      { name: "Краны-манипуляторы", href: "kmu-catalog.html" }
+    ]
 
 
   section.section-list
     .container
       .section-list-wrapper
         h2.visually-hidden Автовышки
-        +aside-menu("aside-menu-vipo")
+        +aside-menu(menuMods, asideMenuItems)
         ul.catalog__list.catalog__list--vipo
           each item in agps
             li.catalog__item

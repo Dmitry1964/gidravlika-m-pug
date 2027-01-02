@@ -20,7 +20,6 @@
 @use './blocks/chetra-section.scss';
 @use './blocks/footer.scss';
 @use './blocks/footer-contacts';
-@use './blocks/aside-menu.scss';
 @use './blocks/section-list.scss';
 
 
@@ -33,3 +32,5 @@
 @use './mixins/map';
 @use './mixins/card-unit.scss';
 @use './mixins/page-banner.scss';
+@use './mixins/aside-menu.scss';
+

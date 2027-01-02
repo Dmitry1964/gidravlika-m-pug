@@ -1,0 +1,6 @@
+mixin aside-menu(menuMods, menuItems)
+  aside.aside-menu(class=menuMods, role="navigation", aria-label="Меню навигации")
+    ul.aside-menu-list
+      each item in menuItems
+        li.aside-menu-item
+          a(href=item.href).aside-menu-link=item.name
