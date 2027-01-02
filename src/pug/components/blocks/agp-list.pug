@@ -64,69 +64,58 @@ mixin agp-list()
       //-   altText: "Изображение автовышки",
       //- },
       {
-        path: "agp",
-        image: "vipo-18",
+        path: "agp-list",
+        image: "agp-18",
         format: "jpg",
-        width: 218,
-        height: 158,
+        formatWeb: "webp",
+        width: 300,
+        height: 250,
         name: "Автогидроподъемник",
-        title: "ВИПО-18",
-        base: "ГАЗ-С41R13, ГАЗ-С41A23",
-        lifting: "18",
-        rotation: "360°",
-        dimensions: "6,7 х 2,55 х 2,26",
+        model: "ВИПО-18",
         href: "agp-vipo-18.html",
         altText: "Изображение автовышки",
       },
 
       {
-        path: "agp",
-        image: "vipo-20",
+        path: "agp-list",
+        image: "agp-20",
         format: "jpg",
-        width: 218,
-        height: 158,
+        formatWeb: "webp",
+        width: 300,
+        height: 250,
         name: "Автогидроподъемник",
-        title: "ВИПО-20",
-        base: "ГАЗ-С41R13, ГАЗ-С41A23",
-        lifting: "20",
-        rotation: "360°",
-        dimensions: "8,6 х 2,55 х 3,09",
+        model: "ВИПО-20",
         href: "agp-vipo-20.html",
         altText: "Изображение автовышки"
       },
       {
-        path: "agp",
-        image: "vipo-22",
+        path: "agp-list",
+        image: "agp-22",
         format: "jpg",
-        width: 218,
-        height: 158,
+        formatWeb: "webp",
+        width: 300,
+        height: 250,
         name: "Автогидроподъемник",
-        title: "ВИПО-22",
-        base: "ГАЗ-С41R13, ГАЗ-С41A23",
-        lifting: "22",
-        rotation: "360°",
-        dimensions: "7,0 х 2,55 х 3,5",
+        model: "ВИПО-22",
         href: "agp-vipo-22.html",
         altText: "Изображение автовышки",
       },
 
       {
-        path: "agp",
-        image: "vipo-24",
+        path: "agp-list",
+        image: "agp-24",
         format: "jpg",
-        width: 218,
-        height: 158,
+        formatWeb: "webp",
+        width: 300,
+        height: 250,
         name: "Автогидроподъемник",
-        title: "ВИПО-24",
-        base: "ГАЗ-С41R13",
-        lifting: "24",
-        rotation: "360°",
-        dimensions: "6,88 х 2,28 х 3,51",
+        model: "ВИПО-24",
         href: "agp-vipo-24.html",
         altText: "Изображение автовышки"
       },
     ]
     const menuMods = "isPageVipo"
+    const cardMods = "isCardVipo"
     const asideMenuItems = [
       { name: "Автогидроподъёмники", href: "#" },
       { name: "Краны-манипуляторы", href: "kmu-catalog.html" }
@@ -138,22 +127,7 @@ mixin agp-list()
       .section-list-wrapper
         h2.visually-hidden Автовышки
         +aside-menu(menuMods, asideMenuItems)
-        ul.catalog__list.catalog__list--vipo
+        ul.catalog-list
           each item in agps
-            li.catalog__item
-              .catalog__item-image
-                //- +picture(item.path, item.image, item.format, item.width, item.height, item.altText)
-                span=item.name
-                h2.catalog__item-title=item.title
-              .catalog__item-params
-                dl
-                  dt Модель шасси
-                  dd=item.base
-                  dt Высота подъема, м
-                  dd=item.lifting
-                  dt Угол поворота стрелы
-                  dd=item.rotation
-                  dt Габариты (ДхВхШ), м
-                  dd=item.dimensions
-
-              //- +btn({text: "Подробнее", href: item.href})
+            a(href=item.href)
+              +card-unit(item.model, item.name, item.path, item.image, item.format, item.formatWeb, item.width, item.height, item.altText, cardMods)

@@ -21,6 +21,8 @@ html {
   line-height: 24px;
   // font-family: "Oswald", Arial, sans-serif;
   color: $color-default-black;
+    background-color: #f6faff;
+
 
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -35,7 +37,7 @@ body {
   height: 100%;
   font-family: $ff-placeholder;
 
-  background-color: $color-default-white;
+;
 }
 
 a {
