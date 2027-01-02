@@ -129,5 +129,5 @@ mixin agp-list()
         +aside-menu(menuMods, asideMenuItems)
         ul.catalog-list
           each item in agps
-            a(href=item.href)
+            a.catalog-list-link(href=item.href)
               +card-unit(item.model, item.name, item.path, item.image, item.format, item.formatWeb, item.width, item.height, item.altText, cardMods)

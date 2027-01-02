@@ -27,6 +27,11 @@
 .aside-menu-link {
   font-size: 1.4rem;
   color: $color-default-white;
+  transition: color 0.3s ease-in-out;
+
+  &:hover {
+    color: $color-lavender-blue;
+  }
 }
 
 .aside-menu.aside-menu--mobile {
