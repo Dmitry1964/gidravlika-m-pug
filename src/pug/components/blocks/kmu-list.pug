@@ -1,0 +1,65 @@
+mixin kmu-list()
+  -
+    const kmus = [
+      {
+        path: "kmu-list",
+        image: "dvina3200_8",
+        format: "jpg",
+        width: 300,
+        height: 250,
+        name: "Кран-манипулятор",
+        model: "Двина 3200.8",
+        altText: "Изображение крана-манипулятора",
+        href: "#"
+      },
+        {
+        path: "kmu-list",
+        image: "dvina3200_9",
+        format: "jpg",
+        width: 300,
+        height: 250,
+        name: "Кран-манипулятор",
+        model: "Двина 4000.10",
+        altText: "Изображение крана-манипулятора",
+        href: "#"
+      },
+        {
+        path: "kmu-list",
+        image: "dvina5000_10",
+        format: "jpg",
+        width: 300,
+        height: 250,
+        name: "Кран-манипулятор",
+        model: "Двина 5000.10",
+        altText: "Изображение крана-манипулятора",
+        href: "#"
+      },
+        {
+        path: "kmu-list",
+        image: "dvina6300_12",
+        format: "jpg",
+        width: 300,
+        height: 250,
+        name: "Кран-манипулятор",
+        model: "Двина 6300.12",
+        altText: "Изображение крана-манипулятора",
+        href: "#"
+      },
+    ]
+    const menuMods = "isPageVipo"
+    const cardMods = "isCardVipo"
+    const asideMenuItems = [
+      { name: "Автогидроподъёмники", href: "agp-catalog.html" },
+      { name: "Краны-манипуляторы", href: "#" }
+    ]
+
+
+  section.section-list
+    .container
+      .section-list-wrapper
+        h2.visually-hidden Краны-манипуляторы
+        +aside-menu(menuMods, asideMenuItems)
+        ul.catalog-list
+          each item in kmus
+            a.catalog-list-link(href=item.href)
+              +card-unit(item.model, item.name, item.path, item.image, item.format, item.formatWeb, item.width, item.height, item.altText, cardMods)
