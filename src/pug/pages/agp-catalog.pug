@@ -11,13 +11,14 @@ block variables
   -const breadcrumbs = [{ name: "Главная", href: "index.html" },{ name: "Каталог автовышки", href: "#" }]
   -const isButton = false
   -const pageTitle = 'Автогидроподъемники'
+  -const bannerMods = 'isVipo'
 
 block main
   main
     //- +banner()
-    +agp-page-banner(pageTitle)
+    +page-banner(pageTitle, bannerMods,'banner', 'agp-banner', 'jpg', 'webp', 1024, 550, 'Баннер АГП ВИПО')
     +breadcrumbs(breadcrumbs, isButton)
-    //- +about()
+    +agp-list()
     //- +vipo-section()
     //- +prof-section()
 

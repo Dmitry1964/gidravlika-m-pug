@@ -1,0 +1,16 @@
+@use '../mixins.scss' as *;
+@use '../variables.scss' as *;
+
+.section-list {
+  padding: 15px 0;
+}
+
+.section-list-wrapper {
+  display: grid;
+  grid-template-columns: 230px 1fr;
+  column-gap: 30px;
+
+  @include vp-767 {
+    display: flex;
+  }
+}

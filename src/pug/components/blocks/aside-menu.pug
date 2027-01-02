@@ -1,0 +1,18 @@
+mixin aside-menu(menuMods)
+  -
+    const menu = [
+      {
+        name: "автовышки",
+        href: "#"
+      },
+      {
+        name: "краны-манипуляторы",
+        href: "#"
+      },
+    ]
+
+  aside(class=menuMods)
+    ul.aside-menu-list
+      each item in menu
+        li.aside-menu-item
+          a(href=item.href).aside-menu-link=item.name

@@ -20,7 +20,8 @@
 @use './blocks/chetra-section.scss';
 @use './blocks/footer.scss';
 @use './blocks/footer-contacts';
-@use './blocks/agp-page-banner.scss';
+@use './blocks/aside-menu.scss';
+@use './blocks/section-list.scss';
 
 
 
@@ -30,3 +31,5 @@
 @use './mixins/card-prof';
 @use './mixins/card-chetra';
 @use './mixins/map';
+@use './mixins/card-unit.scss';
+@use './mixins/page-banner.scss';

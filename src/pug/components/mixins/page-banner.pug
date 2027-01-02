@@ -1,0 +1,7 @@
+mixin page-banner(pageTitle, bannerMods, path, image, format, formatWeb, width, height, altText)
+  .page-banner
+    .container
+      .page-banner-wrapper
+        .page-banner-img
+          +img(path, image, format, formatWeb, width, height, altText)
+        h2.page-banner-title(class=bannerMods)=pageTitle

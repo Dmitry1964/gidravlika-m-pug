@@ -1,0 +1,7 @@
+mixin card-unit(title, name, path, image, format, formatWeb, width, height, altText, cardMods)
+  .card-unit(class=cardMods)
+    .card-unit-img
+      +img(path, image, format, formatWeb, width, height, altText)
+    .card-unit-title
+      h3.card-unit-title=name
+      h3.card-unit-model= title
